@@ -1,0 +1,145 @@
+{
+ "hrrr_analysis": {
+  "status": "ok",
+  "stats": {
+   "rows": 1070184,
+   "rows_expected": 1070184,
+   "zones": 61,
+   "hours_per_zone_min": 17544,
+   "hours_per_zone_max": 17544,
+   "hours_unique_ok": true,
+   "time_index_ok": true,
+   "grid_cells": 23,
+   "missing": {
+    "temperature_2m": 0,
+    "precipitation": 0,
+    "snowfall": 0,
+    "wind_speed_10m": 0
+   },
+   "first_valid": {
+    "temperature_2m": "2024-01-01 05:00:00",
+    "precipitation": "2024-01-01 05:00:00",
+    "snowfall": "2024-01-01 05:00:00",
+    "wind_speed_10m": "2024-01-01 05:00:00"
+   },
+   "sums": {
+    "temperature_2m": 14114111.3,
+    "precipitation": 116291.6,
+    "snowfall": 4349.9,
+    "wind_speed_10m": 13732412.3
+   },
+   "hours_precip_gt0": 52084,
+   "hours_snow_gt0": 9009,
+   "missing_runs": [],
+   "parquet_bytes": 5074513
+  },
+  "seconds": 105.39,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 87.1
+  },
+  "finished_at": "2026-10-28T19:03:06+00:00"
+ },
+ "hrrr_fcst24": {
+  "status": "ok",
+  "stats": {
+   "rows": 1070184,
+   "rows_expected": 1070184,
+   "zones": 61,
+   "hours_per_zone_min": 17544,
+   "hours_per_zone_max": 17544,
+   "hours_unique_ok": true,
+   "time_index_ok": true,
+   "grid_cells": 23,
+   "missing": {
+    "temperature_2m": 28182,
+    "precipitation": 28182,
+    "snowfall": 499590,
+    "wind_speed_10m": 28182
+   },
+   "first_valid": {
+    "temperature_2m": "2024-01-19 18:00:00",
+    "precipitation": "2024-01-19 18:00:00",
+    "snowfall": "2024-12-06 18:00:00",
+    "wind_speed_10m": "2024-01-19 18:00:00"
+   },
+   "sums": {
+    "temperature_2m": 13183974.2,
+    "precipitation": 134339.5,
+    "snowfall": 2687.4,
+    "wind_speed_10m": 14226599.4
+   },
+   "hours_precip_gt0": 66360,
+   "hours_snow_gt0": 5453,
+   "missing_runs": [
+    {
+     "from_utc": "2024-01-01 05:00:00",
+     "to_utc": "2024-01-19 17:00:00",
+     "hours": 445
+    },
+    {
+     "from_utc": "2025-09-08 19:00:00",
+     "to_utc": "2025-09-09 11:00:00",
+     "hours": 17
+    }
+   ],
+   "parquet_bytes": 5028223
+  },
+  "seconds": 165.46,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 87.1
+  },
+  "finished_at": "2026-10-28T19:05:51+00:00"
+ },
+ "comparison": {
+  "status": "ok",
+  "stats": {
+   "rows_both": 1070184,
+   "temperature_2m": {
+    "n": 1042002,
+    "corr": 0.9874,
+    "mean_an": 13.48,
+    "mean_fc24": 12.653,
+    "mae": 1.344
+   },
+   "precipitation": {
+    "n": 1042002,
+    "corr": 0.0883,
+    "mean_an": 0.106,
+    "mean_fc24": 0.129,
+    "mae": 0.177
+   },
+   "snowfall": {
+    "n": 570594,
+    "corr": 0.7542,
+    "mean_an": 0.005,
+    "mean_fc24": 0.005,
+    "mae": 0.004
+   },
+   "wind_speed_10m": {
+    "n": 1042002,
+    "corr": 0.8138,
+    "mean_an": 12.77,
+    "mean_fc24": 13.653,
+    "mae": 3.34
+   },
+   "rain_hour_agreement": 0.9442
+  },
+  "seconds": 0,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 87.1
+  },
+  "finished_at": "2026-10-28T19:05:52+00:00"
+ }
+}

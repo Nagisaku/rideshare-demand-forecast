@@ -1,0 +1,99 @@
+# Rideshare demand forecast: serving layer (MongoDB 8 + Streamlit dashboard).
+#
+# By default, the dashboard joins an external Docker network named "edge" so it can
+# sit behind an existing reverse proxy or Cloudflare Tunnel stack on the host.
+# Create that network once on a fresh host:
+#   docker network create edge
+# To run the bundled Cloudflare Tunnel connector instead:
+#   docker compose --profile tunnel up -d
+#
+# First run:
+#   cp .env.example .env   # fill passwords, TAILSCALE_IP, DATA_SOURCE
+#   docker compose up -d mongo
+#   docker compose up -d --build dashboard
+# Load data (after 09a/09b export is placed in ./data/export):
+#   docker compose run --rm loader --month 2025-01      # trial
+#   docker compose run --rm loader --all                # full load
+#   docker compose run --rm loader --tables             # reload small tables after 09b
+
+services:
+  mongo:
+    image: mongo:8.2   # 8.0.x refuses to start on Linux kernel >= 6.19 (SERVER-121912); 8.2 works
+    container_name: rideshare-mongo
+    command: ["mongod", "--wiredTigerCacheSizeGB", "2", "--bind_ip_all"]
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD}
+      MONGO_INITDB_DATABASE: rideshare
+      MONGO_LOADER_PASSWORD: ${MONGO_LOADER_PASSWORD}
+      MONGO_DASHBOARD_PASSWORD: ${MONGO_DASHBOARD_PASSWORD}
+      MONGO_READER_BJ2542_PASSWORD: ${MONGO_READER_BJ2542_PASSWORD}
+      MONGO_READER_YL15687_PASSWORD: ${MONGO_READER_YL15687_PASSWORD}
+    ports:
+      # loopback for scripts on the host, Tailscale address for Compass; never the public interface
+      - "127.0.0.1:27017:27017"
+      - "${TAILSCALE_IP}:27017:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./mongo-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+    networks: [internal]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  dashboard:
+    build: ./dashboard
+    image: rideshare-dashboard
+    container_name: dashboard
+    environment:
+      DATA_SOURCE: ${DATA_SOURCE:-mongo}
+      MONGO_URI: mongodb://dashboard:${MONGO_DASHBOARD_PASSWORD}@mongo:27017/rideshare?authSource=rideshare
+      STATIC_DIR: /data/export            # used only when DATA_SOURCE=static
+    volumes:
+      - ./data/export:/data/export:ro     # the 09a/09b export doubles as the static snapshot
+    ports:
+      - "${TAILSCALE_IP}:8501:8501"   # teammates can preview over Tailscale without the tunnel
+    depends_on:
+      mongo:
+        condition: service_healthy
+        required: false                   # DATA_SOURCE=static runs without MongoDB
+    restart: unless-stopped
+    networks: [internal, edge]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  loader:
+    build: ./loader
+    image: rideshare-loader
+    profiles: [tools]
+    environment:
+      MONGO_URI: mongodb://loader:${MONGO_LOADER_PASSWORD}@mongo:27017/rideshare?authSource=rideshare
+    volumes:
+      - ./data/export:/data/export:ro
+    depends_on:
+      mongo:
+        condition: service_healthy
+    networks: [internal]
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    profiles: [tunnel]
+    command: tunnel --no-autoupdate run --token ${TUNNEL_TOKEN}
+    restart: unless-stopped
+    networks: [edge]
+
+networks:
+  internal: {}
+  edge:
+    external: true
+
+volumes:
+  mongo_data: {}

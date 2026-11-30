@@ -1,0 +1,534 @@
+{
+ "baselines": {
+  "status": "ok",
+  "stats": {
+   "test_mae": {
+    "h1_four_week_avg": 6.046,
+    "h1_persistence": 5.7917,
+    "h1_seasonal_naive": 7.3096,
+    "h4_four_week_avg": 6.046,
+    "h4_persistence": 7.7374,
+    "h4_seasonal_naive": 7.3096,
+    "h96_four_week_avg": 6.046,
+    "h96_persistence": 9.4555,
+    "h96_seasonal_naive": 7.3096
+   },
+   "seconds_total": 85.8
+  },
+  "seconds": 85.75,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 86.9
+  },
+  "finished_at": "2026-10-29T09:32:26+00:00"
+ },
+ "train_evaluate": {
+  "status": "ok",
+  "stats": {
+   "locks": {
+    "hgb_h96": {
+     "model": "hgb",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "D",
+     "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 127,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0
+     },
+     "fixed": {
+      "loss": "poisson",
+      "max_iter": 500,
+      "early_stopping": true,
+      "validation_fraction": 0.1,
+      "n_iter_no_change": 20,
+      "categorical_features": "from_dtype",
+      "random_state": 0
+     },
+     "validation_mae": 5.3501,
+     "validation_rmse": 9.2849,
+     "validation_basis": "mean of 2024 folds 0-3",
+     "candidates": {
+      "A": 5.4088,
+      "B": 5.3597,
+      "C": 5.3857,
+      "D": 5.3501
+     },
+     "locked_at": "2026-10-29T12:20:22+00:00"
+    },
+    "hgb_h4": {
+     "model": "hgb",
+     "horizon": 4,
+     "weather_source": "an_o4",
+     "config": "D",
+     "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 127,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0
+     },
+     "fixed": {
+      "loss": "poisson",
+      "max_iter": 500,
+      "early_stopping": true,
+      "validation_fraction": 0.1,
+      "n_iter_no_change": 20,
+      "categorical_features": "from_dtype",
+      "random_state": 0
+     },
+     "validation_mae": 4.8791,
+     "validation_rmse": 8.0351,
+     "validation_basis": "mean of 2024 folds 0-3",
+     "candidates": {
+      "A": 4.9215,
+      "B": 4.8902,
+      "C": 4.9131,
+      "D": 4.8791
+     },
+     "locked_at": "2026-10-29T12:20:22+00:00"
+    },
+    "hgb_h1": {
+     "model": "hgb",
+     "horizon": 1,
+     "weather_source": "an_o1",
+     "config": "D",
+     "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 127,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0
+     },
+     "fixed": {
+      "loss": "poisson",
+      "max_iter": 500,
+      "early_stopping": true,
+      "validation_fraction": 0.1,
+      "n_iter_no_change": 20,
+      "categorical_features": "from_dtype",
+      "random_state": 0
+     },
+     "validation_mae": 4.4444,
+     "validation_rmse": 6.8022,
+     "validation_basis": "mean of 2024 folds 0-3",
+     "candidates": {
+      "A": 4.4685,
+      "B": 4.4512,
+      "C": 4.4618,
+      "D": 4.4444
+     },
+     "locked_at": "2026-10-29T12:20:22+00:00"
+    },
+    "rf_h96": {
+     "model": "rf",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "r2",
+     "params": {
+      "max_depth": null,
+      "min_samples_leaf": 20
+     },
+     "fixed": {
+      "n_estimators": 100,
+      "max_samples": 0.2,
+      "max_features": 0.5,
+      "bootstrap": true,
+      "n_jobs": -1,
+      "random_state": 0
+     },
+     "validation_mae": 5.4343,
+     "validation_rmse": 9.4987,
+     "validation_basis": "2024 fold 1",
+     "candidates": {
+      "r1": 5.4754,
+      "r2": 5.4343
+     },
+     "locked_at": "2026-10-29T13:26:29+00:00"
+    }
+   },
+   "final_runs": [
+    {
+     "name": "hgb_fc24",
+     "model": "hgb",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "D",
+     "mae": 5.254519459181272,
+     "rmse": 8.823379449803841,
+     "seconds": 246.9,
+     "n_iter": 500,
+     "finished_at": "2026-10-29T12:26:50+00:00"
+    },
+    {
+     "name": "hgb_an_o4",
+     "model": "hgb",
+     "horizon": 4,
+     "weather_source": "an_o4",
+     "config": "D",
+     "mae": 4.809934698970629,
+     "rmse": 7.786034230253242,
+     "seconds": 279.8,
+     "n_iter": 500,
+     "finished_at": "2026-10-29T12:33:50+00:00"
+    },
+    {
+     "name": "hgb_an_o1",
+     "model": "hgb",
+     "horizon": 1,
+     "weather_source": "an_o1",
+     "config": "D",
+     "mae": 4.454447796244137,
+     "rmse": 6.770624742808868,
+     "seconds": 330.3,
+     "n_iter": 500,
+     "finished_at": "2026-10-29T12:41:45+00:00"
+    },
+    {
+     "name": "hgb_none",
+     "model": "hgb",
+     "horizon": 96,
+     "weather_source": "none",
+     "config": "D",
+     "mae": 5.183562569178279,
+     "rmse": 8.714983413292977,
+     "seconds": 197.1,
+     "n_iter": 500,
+     "finished_at": "2026-10-29T12:59:25+00:00"
+    },
+    {
+     "name": "hgb_an_t",
+     "model": "hgb",
+     "horizon": 96,
+     "weather_source": "an_t",
+     "config": "D",
+     "mae": 5.188273530435574,
+     "rmse": 8.738292632645527,
+     "seconds": 242.0,
+     "n_iter": 500,
+     "finished_at": "2026-10-29T13:20:32+00:00"
+    },
+    {
+     "name": "rf_fc24",
+     "model": "rf",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "r2",
+     "mae": 5.467134537160718,
+     "rmse": 9.252545465616306,
+     "seconds": 263.7,
+     "n_iter": 0,
+     "finished_at": "2026-10-29T13:31:22+00:00"
+    }
+   ],
+   "predictions": {
+    "path": "/content/drive/MyDrive/NYUGeneral/CSGY6513/GroupProject/ProjectShared/features/predictions_2025.parquet",
+    "shape": [
+     6412320,
+     13
+    ]
+   }
+  },
+  "seconds": 0,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 86.6
+  },
+  "finished_at": "2026-10-29T13:31:45+00:00"
+ },
+ "hgb_round2": {
+  "status": "ok",
+  "stats": {
+   "decision": {
+    "round1_validation_mae": 5.3501,
+    "round2_validation_mae": 5.3089,
+    "round2_cv_iters": [
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "adopted": true,
+    "rule": "round 2 is the reported main model only if its 2024 4-fold mean MAE is lower than round 1",
+    "decided_at": "2026-10-30T03:05:28+00:00"
+   },
+   "lock": {
+    "model": "hgb2",
+    "horizon": 96,
+    "weather_source": "fc24",
+    "config": "D",
+    "params": {
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 127,
+     "min_samples_leaf": 200,
+     "l2_regularization": 1.0
+    },
+    "fixed": {
+     "loss": "poisson",
+     "max_iter": 2000,
+     "early_stopping": true,
+     "validation_fraction": 0.1,
+     "n_iter_no_change": 20,
+     "categorical_features": "from_dtype",
+     "random_state": 0
+    },
+    "validation_mae": 5.3089,
+    "validation_rmse": 9.2378,
+    "validation_basis": "mean of 2024 folds 0-3",
+    "candidates": {
+     "D": 5.3089
+    },
+    "locked_at": "2026-10-30T03:05:28+00:00"
+   },
+   "final_runs": [
+    {
+     "name": "hgb2_fc24",
+     "model": "hgb2",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "D",
+     "mae": 5.206043308267726,
+     "rmse": 8.77895021037424,
+     "seconds": 1139.3,
+     "n_iter": 2000,
+     "finished_at": "2026-10-30T03:34:00+00:00"
+    },
+    {
+     "name": "hgb2_none",
+     "model": "hgb2",
+     "horizon": 96,
+     "weather_source": "none",
+     "config": "D",
+     "mae": 5.139191084087367,
+     "rmse": 8.671321995862362,
+     "seconds": 994.3,
+     "n_iter": 2000,
+     "finished_at": "2026-10-30T04:55:14+00:00"
+    },
+    {
+     "name": "hgb2_an_t",
+     "model": "hgb2",
+     "horizon": 96,
+     "weather_source": "an_t",
+     "config": "D",
+     "mae": 5.144089805286406,
+     "rmse": 8.703143157749809,
+     "seconds": 1038.6,
+     "n_iter": 2000,
+     "finished_at": "2026-10-30T07:01:29+00:00"
+    }
+   ],
+   "predictions": {
+    "path": "/content/drive/MyDrive/NYUGeneral/CSGY6513/GroupProject/ProjectShared/features/predictions_2025.parquet",
+    "shape": [
+     6412320,
+     16
+    ]
+   }
+  },
+  "seconds": 0,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 86.6
+  },
+  "finished_at": "2026-10-30T07:02:21+00:00"
+ },
+ "mllib": {
+  "status": "ok",
+  "stats": {
+   "locks": {
+    "mllib_gbt_h96": {
+     "model": "mllib_gbt",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "g2",
+     "params": {
+      "maxIter": 100,
+      "maxDepth": 8,
+      "stepSize": 0.1
+     },
+     "fixed": {
+      "lossType": "squared",
+      "maxBins": 64,
+      "seed": 0,
+      "maxMemoryInMB": 512
+     },
+     "validation_mae": 5.8751,
+     "validation_rmse": 11.2067,
+     "validation_basis": "2024 fold 1",
+     "candidates": {
+      "g1": 5.9153,
+      "g2": 5.8751
+     },
+     "locked_at": "2026-10-31T06:06:14+00:00"
+    },
+    "mllib_rf_h96": {
+     "model": "mllib_rf",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "m2",
+     "params": {
+      "numTrees": 50,
+      "maxDepth": 14,
+      "minInstancesPerNode": 20
+     },
+     "fixed": {
+      "maxBins": 64,
+      "seed": 0,
+      "subsamplingRate": 0.2,
+      "featureSubsetStrategy": "onethird",
+      "maxMemoryInMB": 1024
+     },
+     "validation_mae": 5.5068,
+     "validation_rmse": 9.4421,
+     "validation_basis": "2024 fold 1",
+     "candidates": {
+      "m1": 5.5623,
+      "m2": 5.5068
+     },
+     "locked_at": "2026-10-31T06:06:14+00:00"
+    }
+   },
+   "final_runs": [
+    {
+     "name": "mllib_gbt_fc24",
+     "model": "mllib_gbt",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "g2",
+     "mae": 5.438354734733178,
+     "rmse": 9.08701407423208,
+     "seconds": 1221.9,
+     "n_iter": 100,
+     "finished_at": "2026-10-31T06:28:13+00:00"
+    },
+    {
+     "name": "mllib_rf_fc24",
+     "model": "mllib_rf",
+     "horizon": 96,
+     "weather_source": "fc24",
+     "config": "m2",
+     "mae": 5.477448897300527,
+     "rmse": 9.236560091025249,
+     "seconds": 1607.6,
+     "n_iter": 50,
+     "finished_at": "2026-10-31T13:55:50+00:00"
+    }
+   ],
+   "experiment_g": [
+    {
+     "experiment": "G_mllib_scale",
+     "setting": "mllib_gbt:g1 {\"maxIter\": 50, \"maxDepth\": 6, \"stepSize\": 0.1}",
+     "months": 1,
+     "phase": "fit",
+     "run": 1,
+     "seconds": 58.49,
+     "n_train": 99552,
+     "n_val": 532896,
+     "mae": 5.847483035804107,
+     "rmse": 9.900788551658612,
+     "relative_mae": 0.2789976709536433,
+     "share_clipped_below_0": 0.01334,
+     "peak_rss_mb": 7253,
+     "peak_machine_used_mb": 9343,
+     "memory_basis": "Spark JVM RSS",
+     "spark_master": "local[*]",
+     "runtime": "{\"python\": \"3.13.18\", \"cpu_count\": 2, \"ram_gb\": 12.7, \"high_ram\": false, \"disk_free_gb\": 86.7}",
+     "finished_at": "2026-10-31T13:57:03+00:00"
+    },
+    {
+     "experiment": "G_mllib_scale",
+     "setting": "mllib_gbt:g1 {\"maxIter\": 50, \"maxDepth\": 6, \"stepSize\": 0.1}",
+     "months": 3,
+     "phase": "fit",
+     "run": 1,
+     "seconds": 102.49,
+     "n_train": 368928,
+     "n_val": 532896,
+     "mae": 5.689858563671653,
+     "rmse": 9.529553067529696,
+     "relative_mae": 0.2952195427854877,
+     "share_clipped_below_0": 0.00194,
+     "peak_rss_mb": 7933,
+     "peak_machine_used_mb": 10048,
+     "memory_basis": "Spark JVM RSS",
+     "spark_master": "local[*]",
+     "runtime": "{\"python\": \"3.13.18\", \"cpu_count\": 2, \"ram_gb\": 12.7, \"high_ram\": false, \"disk_free_gb\": 86.8}",
+     "finished_at": "2026-10-31T13:58:56+00:00"
+    },
+    {
+     "experiment": "G_mllib_scale",
+     "setting": "mllib_gbt:g1 {\"maxIter\": 50, \"maxDepth\": 6, \"stepSize\": 0.1}",
+     "months": 6,
+     "phase": "fit",
+     "run": 1,
+     "seconds": 172.09,
+     "n_train": 737856,
+     "n_val": 532896,
+     "mae": 5.645935273007958,
+     "rmse": 9.547043297542142,
+     "relative_mae": 0.2885830353418259,
+     "share_clipped_below_0": 0.00242,
+     "peak_rss_mb": 8762,
+     "peak_machine_used_mb": 10867,
+     "memory_basis": "Spark JVM RSS",
+     "spark_master": "local[*]",
+     "runtime": "{\"python\": \"3.13.18\", \"cpu_count\": 2, \"ram_gb\": 12.7, \"high_ram\": false, \"disk_free_gb\": 86.8}",
+     "finished_at": "2026-10-31T14:02:03+00:00"
+    },
+    {
+     "experiment": "G_mllib_scale",
+     "setting": "mllib_gbt:g1 {\"maxIter\": 50, \"maxDepth\": 6, \"stepSize\": 0.1}",
+     "months": 12,
+     "phase": "fit",
+     "run": 1,
+     "seconds": 325.28,
+     "n_train": 1569408,
+     "n_val": 532896,
+     "mae": 5.915328720184762,
+     "rmse": 10.635450090448876,
+     "relative_mae": 0.2908598607300982,
+     "share_clipped_below_0": 0.00675,
+     "peak_rss_mb": 8804,
+     "peak_machine_used_mb": 10963,
+     "memory_basis": "Spark JVM RSS",
+     "spark_master": "local[*]",
+     "runtime": "{\"python\": \"3.13.18\", \"cpu_count\": 2, \"ram_gb\": 12.7, \"high_ram\": false, \"disk_free_gb\": 86.8}",
+     "finished_at": "2026-10-31T14:07:42+00:00"
+    }
+   ],
+   "predictions": {
+    "path": "/content/drive/MyDrive/NYUGeneral/CSGY6513/GroupProject/ProjectShared/features/predictions_2025.parquet",
+    "shape": [
+     6412320,
+     18
+    ]
+   },
+   "spark": {
+    "version": "4.0.4",
+    "master": "local[*]",
+    "default_parallelism": 2,
+    "driver_memory": "8g",
+    "shuffle_partitions": "16",
+    "session_timezone": "UTC"
+   }
+  },
+  "seconds": 0,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 86.4
+  },
+  "finished_at": "2026-10-31T14:24:28+00:00"
+ }
+}

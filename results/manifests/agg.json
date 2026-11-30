@@ -1,0 +1,26 @@
+{
+ "zone_15min": {
+  "status": "ok",
+  "stats": {
+   "rows": 4280736,
+   "rows_expected": 4280736,
+   "rows_ok": true,
+   "duplicate_keys": 0,
+   "sum_n_total": 128484782,
+   "trips": 128484782,
+   "totals_match": true,
+   "slots_per_zone_day_min": 96,
+   "slots_per_zone_day_max": 96,
+   "seconds_build": 439.8
+  },
+  "seconds": 12.2,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 83.0
+  },
+  "finished_at": "2026-10-28T18:55:49+00:00"
+ }
+}

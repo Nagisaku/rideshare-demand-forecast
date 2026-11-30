@@ -1,0 +1,63 @@
+{
+ "methods": {
+  "hgb2": {
+   "mae": 5.1181,
+   "rmse": 8.6365,
+   "n_rows": 2137440,
+   "deployable": false
+  },
+  "four_week_avg": {
+   "mae": 6.046,
+   "rmse": 10.3858,
+   "n_rows": 2137440,
+   "deployable": false
+  },
+  "recursive": {
+   "mae": 5.5258,
+   "rmse": 9.3556,
+   "n_rows": 2137440,
+   "deployable": true
+  },
+  "proxy_lags": {
+   "mae": 5.5177,
+   "rmse": 9.3484,
+   "n_rows": 2137440,
+   "deployable": true
+  },
+  "hgb_nolag": {
+   "mae": 5.4734,
+   "rmse": 9.4137,
+   "n_rows": 2137440,
+   "deployable": true
+  },
+  "seasonal_52w": {
+   "mae": 7.106,
+   "rmse": 12.0007,
+   "n_rows": 2137440,
+   "deployable": true
+  },
+  "profile_2024": {
+   "mae": 5.7901,
+   "rmse": 9.9919,
+   "n_rows": 2137440,
+   "deployable": true
+  }
+ },
+ "growth_factor_by_month": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0536,
+  "4": 1.0492,
+  "5": 0.9704,
+  "6": 1.0181,
+  "7": 1.029,
+  "8": 1.022,
+  "9": 1.0297,
+  "10": 1.0235,
+  "11": 1.0164,
+  "12": 1.0682
+ },
+ "release_rule": "targets in month m use counts known to the last day of month m-2",
+ "main_model": "hgb2_fc24p",
+ "finished_at": "2026-11-05T22:47:39+00:00"
+}

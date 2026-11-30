@@ -1,0 +1,465 @@
+{
+ "scheme": "2024 split into Monday-Sunday weeks from 2024-01-01; week i -> fold i % 4; week 0 (Jan 1-7) excluded because the 4-week lags are empty; 2025 is the test year (fold -1)",
+ "fold_values": {
+  "0-3": "2024 cross-validation folds",
+  "-2": "excluded (2024-01-01..07)",
+  "-1": "2025 test"
+ },
+ "weeks": [
+  {
+   "week": 0,
+   "start": "2024-01-01",
+   "end": "2024-01-07",
+   "days": 7,
+   "fold": -2,
+   "special_days": [
+    "new_year"
+   ]
+  },
+  {
+   "week": 1,
+   "start": "2024-01-08",
+   "end": "2024-01-14",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 2,
+   "start": "2024-01-15",
+   "end": "2024-01-21",
+   "days": 7,
+   "fold": 2,
+   "special_days": [
+    "mlk_day"
+   ]
+  },
+  {
+   "week": 3,
+   "start": "2024-01-22",
+   "end": "2024-01-28",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 4,
+   "start": "2024-01-29",
+   "end": "2024-02-04",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 5,
+   "start": "2024-02-05",
+   "end": "2024-02-11",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 6,
+   "start": "2024-02-12",
+   "end": "2024-02-18",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 7,
+   "start": "2024-02-19",
+   "end": "2024-02-25",
+   "days": 7,
+   "fold": 3,
+   "special_days": [
+    "presidents_day"
+   ]
+  },
+  {
+   "week": 8,
+   "start": "2024-02-26",
+   "end": "2024-03-03",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 9,
+   "start": "2024-03-04",
+   "end": "2024-03-10",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 10,
+   "start": "2024-03-11",
+   "end": "2024-03-17",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 11,
+   "start": "2024-03-18",
+   "end": "2024-03-24",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 12,
+   "start": "2024-03-25",
+   "end": "2024-03-31",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 13,
+   "start": "2024-04-01",
+   "end": "2024-04-07",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 14,
+   "start": "2024-04-08",
+   "end": "2024-04-14",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 15,
+   "start": "2024-04-15",
+   "end": "2024-04-21",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 16,
+   "start": "2024-04-22",
+   "end": "2024-04-28",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 17,
+   "start": "2024-04-29",
+   "end": "2024-05-05",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 18,
+   "start": "2024-05-06",
+   "end": "2024-05-12",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 19,
+   "start": "2024-05-13",
+   "end": "2024-05-19",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 20,
+   "start": "2024-05-20",
+   "end": "2024-05-26",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 21,
+   "start": "2024-05-27",
+   "end": "2024-06-02",
+   "days": 7,
+   "fold": 1,
+   "special_days": [
+    "memorial_day"
+   ]
+  },
+  {
+   "week": 22,
+   "start": "2024-06-03",
+   "end": "2024-06-09",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 23,
+   "start": "2024-06-10",
+   "end": "2024-06-16",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 24,
+   "start": "2024-06-17",
+   "end": "2024-06-23",
+   "days": 7,
+   "fold": 0,
+   "special_days": [
+    "juneteenth"
+   ]
+  },
+  {
+   "week": 25,
+   "start": "2024-06-24",
+   "end": "2024-06-30",
+   "days": 7,
+   "fold": 1,
+   "special_days": [
+    "pride"
+   ]
+  },
+  {
+   "week": 26,
+   "start": "2024-07-01",
+   "end": "2024-07-07",
+   "days": 7,
+   "fold": 2,
+   "special_days": [
+    "independence_day"
+   ]
+  },
+  {
+   "week": 27,
+   "start": "2024-07-08",
+   "end": "2024-07-14",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 28,
+   "start": "2024-07-15",
+   "end": "2024-07-21",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 29,
+   "start": "2024-07-22",
+   "end": "2024-07-28",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 30,
+   "start": "2024-07-29",
+   "end": "2024-08-04",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 31,
+   "start": "2024-08-05",
+   "end": "2024-08-11",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 32,
+   "start": "2024-08-12",
+   "end": "2024-08-18",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 33,
+   "start": "2024-08-19",
+   "end": "2024-08-25",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 34,
+   "start": "2024-08-26",
+   "end": "2024-09-01",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 35,
+   "start": "2024-09-02",
+   "end": "2024-09-08",
+   "days": 7,
+   "fold": 3,
+   "special_days": [
+    "labor_day"
+   ]
+  },
+  {
+   "week": 36,
+   "start": "2024-09-09",
+   "end": "2024-09-15",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 37,
+   "start": "2024-09-16",
+   "end": "2024-09-22",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 38,
+   "start": "2024-09-23",
+   "end": "2024-09-29",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 39,
+   "start": "2024-09-30",
+   "end": "2024-10-06",
+   "days": 7,
+   "fold": 3,
+   "special_days": []
+  },
+  {
+   "week": 40,
+   "start": "2024-10-07",
+   "end": "2024-10-13",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 41,
+   "start": "2024-10-14",
+   "end": "2024-10-20",
+   "days": 7,
+   "fold": 1,
+   "special_days": [
+    "columbus_day"
+   ]
+  },
+  {
+   "week": 42,
+   "start": "2024-10-21",
+   "end": "2024-10-27",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 43,
+   "start": "2024-10-28",
+   "end": "2024-11-03",
+   "days": 7,
+   "fold": 3,
+   "special_days": [
+    "halloween",
+    "nyc_marathon"
+   ]
+  },
+  {
+   "week": 44,
+   "start": "2024-11-04",
+   "end": "2024-11-10",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 45,
+   "start": "2024-11-11",
+   "end": "2024-11-17",
+   "days": 7,
+   "fold": 1,
+   "special_days": [
+    "veterans_day"
+   ]
+  },
+  {
+   "week": 46,
+   "start": "2024-11-18",
+   "end": "2024-11-24",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 47,
+   "start": "2024-11-25",
+   "end": "2024-12-01",
+   "days": 7,
+   "fold": 3,
+   "special_days": [
+    "thanksgiving",
+    "thanksgiving_eve"
+   ]
+  },
+  {
+   "week": 48,
+   "start": "2024-12-02",
+   "end": "2024-12-08",
+   "days": 7,
+   "fold": 0,
+   "special_days": []
+  },
+  {
+   "week": 49,
+   "start": "2024-12-09",
+   "end": "2024-12-15",
+   "days": 7,
+   "fold": 1,
+   "special_days": []
+  },
+  {
+   "week": 50,
+   "start": "2024-12-16",
+   "end": "2024-12-22",
+   "days": 7,
+   "fold": 2,
+   "special_days": []
+  },
+  {
+   "week": 51,
+   "start": "2024-12-23",
+   "end": "2024-12-29",
+   "days": 7,
+   "fold": 3,
+   "special_days": [
+    "christmas",
+    "christmas_eve"
+   ]
+  },
+  {
+   "week": 52,
+   "start": "2024-12-30",
+   "end": "2024-12-31",
+   "days": 2,
+   "fold": 0,
+   "special_days": [
+    "nye"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "zone_15min": {
+  "status": "ok",
+  "stats": {
+   "rows": 4280736,
+   "duplicate_keys": 0,
+   "columns": 55,
+   "rows_by_fold": {
+    "-2": 40992,
+    "3": 532896,
+    "2": 532896,
+    "-1": 2137440,
+    "1": 532896,
+    "0": 503616
+   },
+   "rows_by_day_type": {
+    "normal": 3987936,
+    "event": 70272,
+    "pre_holiday": 93696,
+    "holiday": 128832
+   },
+   "nulls": {
+    "lag_1": 61,
+    "lag_2": 122,
+    "lag_3": 183,
+    "lag_4": 244,
+    "mean_l1_4": 244,
+    "mean_l4_15": 915,
+    "lag_96": 5856,
+    "lag_192": 11712,
+    "mean_d1_7": 40992,
+    "sum_l96_191": 11651,
+    "mean_l96_100": 6100,
+    "lag_672": 40992,
+    "mean_w1_4": 40992,
+    "std_w1_4": 81984,
+    "temperature_2m_fc24": 112728,
+    "precipitation_fc24": 112728,
+    "wind_speed_10m_fc24": 112728,
+    "is_rain_fc24": 112728,
+    "is_snow_fc24": 112728,
+    "precip_fc24_6h": 115168,
+    "temperature_2m_an_o1": 61,
+    "precipitation_an_o1": 61,
+    "wind_speed_10m_an_o1": 61,
+    "is_rain_an_o1": 61,
+    "is_snow_an_o1": 61,
+    "temperature_2m_an_o4": 244,
+    "precipitation_an_o4": 244,
+    "wind_speed_10m_an_o4": 244,
+    "is_rain_an_o4": 244,
+    "is_snow_an_o4": 244
+   },
+   "nulls_outside_excluded_week": {
+    "std_w1_4": 40992,
+    "temperature_2m_fc24": 71736,
+    "precipitation_fc24": 71736,
+    "wind_speed_10m_fc24": 71736,
+    "is_rain_fc24": 71736,
+    "is_snow_fc24": 71736,
+    "precip_fc24_6h": 74176
+   },
+   "lag_checks": {
+    "lag_1": {
+     "compared": 4280675,
+     "mismatch": 0,
+     "missing_source_but_lag_set": 0
+    },
+    "lag_4": {
+     "compared": 4280492,
+     "mismatch": 0,
+     "missing_source_but_lag_set": 0
+    },
+    "lag_96": {
+     "compared": 4274880,
+     "mismatch": 0,
+     "missing_source_but_lag_set": 0
+    },
+    "lag_672": {
+     "compared": 4239744,
+     "mismatch": 0,
+     "missing_source_but_lag_set": 0
+    }
+   },
+   "leakage_audit": {
+    "1": {
+     "n_columns": 28,
+     "bad_lags": [],
+     "foreign_weather": []
+    },
+    "4": {
+     "n_columns": 24,
+     "bad_lags": [],
+     "foreign_weather": []
+    },
+    "96": {
+     "n_columns": 23,
+     "bad_lags": [],
+     "foreign_weather": []
+    }
+   },
+   "seconds_build": 374.5,
+   "seconds_lag_check": 223.0
+  },
+  "seconds": 86.1,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 84.9
+  },
+  "finished_at": "2026-10-28T19:47:22+00:00"
+ }
+}

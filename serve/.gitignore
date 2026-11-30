@@ -1,0 +1,5 @@
+.env
+data/
+backups/
+dashboard/static_data/
+__pycache__/

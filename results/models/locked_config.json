@@ -1,0 +1,213 @@
+{
+ "hgb_h96": {
+  "model": "hgb",
+  "horizon": 96,
+  "weather_source": "fc24",
+  "config": "D",
+  "params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 127,
+   "min_samples_leaf": 200,
+   "l2_regularization": 1.0
+  },
+  "fixed": {
+   "loss": "poisson",
+   "max_iter": 500,
+   "early_stopping": true,
+   "validation_fraction": 0.1,
+   "n_iter_no_change": 20,
+   "categorical_features": "from_dtype",
+   "random_state": 0
+  },
+  "validation_mae": 5.3501,
+  "validation_rmse": 9.2849,
+  "validation_basis": "mean of 2024 folds 0-3",
+  "candidates": {
+   "A": 5.4088,
+   "B": 5.3597,
+   "C": 5.3857,
+   "D": 5.3501
+  },
+  "locked_at": "2026-10-29T12:20:22+00:00"
+ },
+ "hgb_h4": {
+  "model": "hgb",
+  "horizon": 4,
+  "weather_source": "an_o4",
+  "config": "D",
+  "params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 127,
+   "min_samples_leaf": 200,
+   "l2_regularization": 1.0
+  },
+  "fixed": {
+   "loss": "poisson",
+   "max_iter": 500,
+   "early_stopping": true,
+   "validation_fraction": 0.1,
+   "n_iter_no_change": 20,
+   "categorical_features": "from_dtype",
+   "random_state": 0
+  },
+  "validation_mae": 4.8791,
+  "validation_rmse": 8.0351,
+  "validation_basis": "mean of 2024 folds 0-3",
+  "candidates": {
+   "A": 4.9215,
+   "B": 4.8902,
+   "C": 4.9131,
+   "D": 4.8791
+  },
+  "locked_at": "2026-10-29T12:20:22+00:00"
+ },
+ "hgb_h1": {
+  "model": "hgb",
+  "horizon": 1,
+  "weather_source": "an_o1",
+  "config": "D",
+  "params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 127,
+   "min_samples_leaf": 200,
+   "l2_regularization": 1.0
+  },
+  "fixed": {
+   "loss": "poisson",
+   "max_iter": 500,
+   "early_stopping": true,
+   "validation_fraction": 0.1,
+   "n_iter_no_change": 20,
+   "categorical_features": "from_dtype",
+   "random_state": 0
+  },
+  "validation_mae": 4.4444,
+  "validation_rmse": 6.8022,
+  "validation_basis": "mean of 2024 folds 0-3",
+  "candidates": {
+   "A": 4.4685,
+   "B": 4.4512,
+   "C": 4.4618,
+   "D": 4.4444
+  },
+  "locked_at": "2026-10-29T12:20:22+00:00"
+ },
+ "rf_h96": {
+  "model": "rf",
+  "horizon": 96,
+  "weather_source": "fc24",
+  "config": "r2",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 20
+  },
+  "fixed": {
+   "n_estimators": 100,
+   "max_samples": 0.2,
+   "max_features": 0.5,
+   "bootstrap": true,
+   "n_jobs": -1,
+   "random_state": 0
+  },
+  "validation_mae": 5.4343,
+  "validation_rmse": 9.4987,
+  "validation_basis": "2024 fold 1",
+  "candidates": {
+   "r1": 5.4754,
+   "r2": 5.4343
+  },
+  "locked_at": "2026-10-29T13:26:29+00:00"
+ },
+ "hgb2_h96": {
+  "model": "hgb2",
+  "horizon": 96,
+  "weather_source": "fc24",
+  "config": "D",
+  "params": {
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 127,
+   "min_samples_leaf": 200,
+   "l2_regularization": 1.0
+  },
+  "fixed": {
+   "loss": "poisson",
+   "max_iter": 2000,
+   "early_stopping": true,
+   "validation_fraction": 0.1,
+   "n_iter_no_change": 20,
+   "categorical_features": "from_dtype",
+   "random_state": 0
+  },
+  "validation_mae": 5.3089,
+  "validation_rmse": 9.2378,
+  "validation_basis": "mean of 2024 folds 0-3",
+  "candidates": {
+   "D": 5.3089
+  },
+  "locked_at": "2026-10-30T03:05:28+00:00"
+ },
+ "round2_h96": {
+  "round1_validation_mae": 5.3501,
+  "round2_validation_mae": 5.3089,
+  "round2_cv_iters": [
+   2000,
+   2000,
+   2000,
+   2000
+  ],
+  "adopted": true,
+  "rule": "round 2 is the reported main model only if its 2024 4-fold mean MAE is lower than round 1",
+  "decided_at": "2026-10-30T03:05:28+00:00"
+ },
+ "mllib_gbt_h96": {
+  "model": "mllib_gbt",
+  "horizon": 96,
+  "weather_source": "fc24",
+  "config": "g2",
+  "params": {
+   "maxIter": 100,
+   "maxDepth": 8,
+   "stepSize": 0.1
+  },
+  "fixed": {
+   "lossType": "squared",
+   "maxBins": 64,
+   "seed": 0,
+   "maxMemoryInMB": 512
+  },
+  "validation_mae": 5.8751,
+  "validation_rmse": 11.2067,
+  "validation_basis": "2024 fold 1",
+  "candidates": {
+   "g1": 5.9153,
+   "g2": 5.8751
+  },
+  "locked_at": "2026-10-31T06:06:14+00:00"
+ },
+ "mllib_rf_h96": {
+  "model": "mllib_rf",
+  "horizon": 96,
+  "weather_source": "fc24",
+  "config": "m2",
+  "params": {
+   "numTrees": 50,
+   "maxDepth": 14,
+   "minInstancesPerNode": 20
+  },
+  "fixed": {
+   "maxBins": 64,
+   "seed": 0,
+   "subsamplingRate": 0.2,
+   "featureSubsetStrategy": "onethird",
+   "maxMemoryInMB": 1024
+  },
+  "validation_mae": 5.5068,
+  "validation_rmse": 9.4421,
+  "validation_basis": "2024 fold 1",
+  "candidates": {
+   "m1": 5.5623,
+   "m2": 5.5068
+  },
+  "locked_at": "2026-10-31T06:06:14+00:00"
+ }
+}

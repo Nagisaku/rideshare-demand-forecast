@@ -1,0 +1,38 @@
+{
+ "variant": "fc24p",
+ "weather_columns": [
+  "precipitation_fc24",
+  "is_rain_fc24",
+  "precip_fc24_6h"
+ ],
+ "config": "D",
+ "settings": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 127,
+  "min_samples_leaf": 200,
+  "l2_regularization": 1.0
+ },
+ "variant_validation_mae": 5.2931,
+ "reference_validation_mae": 5.3089,
+ "variant_folds": [
+  5.1236,
+  5.2085,
+  5.2909,
+  5.5492
+ ],
+ "reference_folds": [
+  5.1282,
+  5.2147,
+  5.2909,
+  5.6016
+ ],
+ "variant_iters": [
+  2000,
+  2000,
+  2000,
+  2000
+ ],
+ "rule": "adopted only if the 2024 4-fold mean MAE is below the locked hgb2 (full forecast weather) value; written before 2025 is scored; 2025 is scored once and reported either way",
+ "decided_at": "2026-11-02T05:18:22+00:00",
+ "adopted": true
+}

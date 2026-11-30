@@ -1,0 +1,10 @@
+experiment,setting,months,phase,run,seconds,bytes_in,bytes_out,rows_out,peak_rss_mb,peak_machine_used_mb,memory_basis,status,note,runtime,finished_at
+D_format,write_csv_copy,1,write,1,52.8,187332462,988808145,,2696,4505,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:02:44+00:00
+D_format,filter_count_parquet,1,query,1,0.94,187332462,,157891,1049,2850,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:02:45+00:00
+D_format,filter_count_csv,1,query,1,15.51,988808145,,157891,847,2652,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:00+00:00
+D_format,raw_5_columns,1,scan_noop,1,5.66,491076642,,5,899,2662,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:06+00:00
+D_format,raw_all_columns,1,scan_noop,1,30.59,491076642,,25,1490,3294,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:36+00:00
+D_format,filter_count_parquet,1,query,2,0.49,187332462,,157891,1442,3241,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:37+00:00
+D_format,filter_count_csv,1,query,2,14.14,988808145,,157891,1443,3258,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:51+00:00
+D_format,raw_5_columns,1,scan_noop,2,6.12,491076642,,5,1037,2819,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:03:57+00:00
+D_format,raw_all_columns,1,scan_noop,2,29.28,491076642,,25,1537,3318,Spark JVM RSS,ok,,"{""python"": ""3.13.18"", ""cpu_count"": 2, ""ram_gb"": 12.7, ""high_ram"": false, ""disk_free_gb"": 76.3}",2026-10-31T15:04:27+00:00

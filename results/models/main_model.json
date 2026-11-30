@@ -1,0 +1,33 @@
+{
+ "predictions": "features/predictions_2025_v2.parquet",
+ "horizons": {
+  "h1": {
+   "name": "hgb_an_o1",
+   "prediction_column": "y_pred_hgb_an_o1",
+   "model_dir": "models/h1/hgb_an_o1"
+  },
+  "h4": {
+   "name": "hgb_an_o4",
+   "prediction_column": "y_pred_hgb_an_o4",
+   "model_dir": "models/h4/hgb_an_o4"
+  },
+  "h96": {
+   "name": "hgb2_fc24p",
+   "prediction_column": "y_pred_hgb2_fc24p",
+   "model_dir": "models/h96/hgb2_fc24p",
+   "replaces": "hgb2_fc24",
+   "weather_columns": [
+    "precipitation_fc24",
+    "is_rain_fc24",
+    "precip_fc24_6h"
+   ],
+   "validation_mae_2024": 5.2931,
+   "replaced_validation_mae_2024": 5.3089,
+   "test_mae_2025": 5.1181,
+   "test_rmse_2025": 8.6365,
+   "decision": "weather_followup/precip_only/decision.json",
+   "note": "designed after the 2025 results of the original weather versions were seen (11a); adopted by a rule that uses 2024 only, written before its 2025 score"
+  }
+ },
+ "registered_at": "2026-11-02T13:52:59+00:00"
+}

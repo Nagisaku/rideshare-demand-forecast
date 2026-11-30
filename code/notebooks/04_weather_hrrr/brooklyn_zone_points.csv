@@ -1,0 +1,62 @@
+zone_id,zone,latitude,longitude,representative_method
+11,Bath Beach,40.604273,-74.007488,centroid_of_largest_polygon
+14,Bay Ridge,40.624835,-74.029892,centroid_of_largest_polygon
+17,Bedford,40.691507,-73.949905,centroid_of_largest_polygon
+21,Bensonhurst East,40.601429,-73.983537,centroid_of_largest_polygon
+22,Bensonhurst West,40.612218,-73.995259,centroid_of_largest_polygon
+25,Boerum Hill,40.685634,-73.986114,centroid_of_largest_polygon
+26,Borough Park,40.63095,-73.988661,centroid_of_largest_polygon
+29,Brighton Beach,40.580922,-73.961217,centroid_of_largest_polygon
+33,Brooklyn Heights,40.695798,-73.99525,centroid_of_largest_polygon
+34,Brooklyn Navy Yard,40.700848,-73.971173,centroid_of_largest_polygon
+35,Brownsville,40.664003,-73.910258,centroid_of_largest_polygon
+36,Bushwick North,40.700522,-73.91771,centroid_of_largest_polygon
+37,Bushwick South,40.694994,-73.92224,centroid_of_largest_polygon
+39,Canarsie,40.638037,-73.899735,centroid_of_largest_polygon
+40,Carroll Gardens,40.679199,-73.995956,centroid_of_largest_polygon
+49,Clinton Hill,40.687967,-73.962363,centroid_of_largest_polygon
+52,Cobble Hill,40.686651,-73.996724,centroid_of_largest_polygon
+54,Columbia Street,40.687005,-74.002755,centroid_of_largest_polygon
+55,Coney Island,40.576961,-73.987943,centroid_of_largest_polygon
+61,Crown Heights North,40.674469,-73.939287,centroid_of_largest_polygon
+62,Crown Heights South,40.66654,-73.948789,centroid_of_largest_polygon
+63,Cypress Hills,40.68384,-73.878173,centroid_of_largest_polygon
+65,Downtown Brooklyn/MetroTech,40.695337,-73.986086,centroid_of_largest_polygon
+66,DUMBO/Vinegar Hill,40.702258,-73.985701,centroid_of_largest_polygon
+67,Dyker Heights,40.619619,-74.013802,centroid_of_largest_polygon
+71,East Flatbush/Farragut,40.644288,-73.937966,centroid_of_largest_polygon
+72,East Flatbush/Remsen Village,40.652365,-73.922251,centroid_of_largest_polygon
+76,East New York,40.660935,-73.876821,centroid_of_largest_polygon
+77,East New York/Pennsylvania Avenue,40.666559,-73.895364,centroid_of_largest_polygon
+80,East Williamsburg,40.71537,-73.936793,centroid_of_largest_polygon
+85,Erasmus,40.646116,-73.951623,centroid_of_largest_polygon
+89,Flatbush/Ditmas Park,40.6379,-73.960968,centroid_of_largest_polygon
+91,Flatlands,40.626273,-73.930097,centroid_of_largest_polygon
+97,Fort Greene,40.690787,-73.974882,centroid_of_largest_polygon
+106,Gowanus,40.673513,-73.990647,centroid_of_largest_polygon
+108,Gravesend,40.588403,-73.981431,centroid_of_largest_polygon
+111,Green-Wood Cemetery,40.652137,-73.990235,centroid_of_largest_polygon
+112,Greenpoint,40.729507,-73.949538,centroid_of_largest_polygon
+123,Homecrest,40.599954,-73.964334,centroid_of_largest_polygon
+133,Kensington,40.64059,-73.976199,centroid_of_largest_polygon
+149,Madison,40.604914,-73.948136,centroid_of_largest_polygon
+150,Manhattan Beach,40.580473,-73.943629,centroid_of_largest_polygon
+154,Marine Park/Floyd Bennett Field,40.593986,-73.901104,centroid_of_largest_polygon
+155,Marine Park/Mill Basin,40.614591,-73.915277,centroid_of_largest_polygon
+165,Midwood,40.620924,-73.956825,centroid_of_largest_polygon
+177,Ocean Hill,40.676644,-73.913632,centroid_of_largest_polygon
+178,Ocean Parkway South,40.617315,-73.970326,centroid_of_largest_polygon
+181,Park Slope,40.670374,-73.981414,centroid_of_largest_polygon
+188,Prospect-Lefferts Gardens,40.658744,-73.947442,centroid_of_largest_polygon
+189,Prospect Heights,40.677635,-73.967587,centroid_of_largest_polygon
+190,Prospect Park,40.661622,-73.968914,centroid_of_largest_polygon
+195,Red Hook,40.675549,-74.009178,centroid_of_largest_polygon
+210,Sheepshead Bay,40.592024,-73.940507,centroid_of_largest_polygon
+217,South Williamsburg,40.703916,-73.958597,centroid_of_largest_polygon
+222,Starrett City,40.647527,-73.882403,centroid_of_largest_polygon
+225,Stuyvesant Heights,40.688168,-73.931888,centroid_of_largest_polygon
+227,Sunset Park East,40.641886,-74.004652,centroid_of_largest_polygon
+228,Sunset Park West,40.652355,-74.011271,centroid_of_largest_polygon
+255,Williamsburg (North Side),40.718804,-73.957418,centroid_of_largest_polygon
+256,Williamsburg (South Side),40.71088,-73.959905,centroid_of_largest_polygon
+257,Windsor Terrace,40.653612,-73.977983,centroid_of_largest_polygon

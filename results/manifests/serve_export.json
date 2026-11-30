@@ -1,0 +1,82 @@
+{
+ "trial": {
+  "status": "ok",
+  "stats": {
+   "zones": 61,
+   "counts_daily": 1891,
+   "weather_daily": 3782,
+   "predictions_daily": 5673,
+   "metrics": 24579,
+   "bench": 108,
+   "calendar": 731,
+   "checks": {
+    "counts_rows_ok": true,
+    "weather_rows_ok": true,
+    "days": 31,
+    "spot_check": {
+     "zone_id": 76,
+     "date": "2025-01-29",
+     "agg_rows": 96,
+     "array_sum": 6505,
+     "agg_sum": 6505,
+     "equal": true
+    },
+    "y_true_matches_counts": {
+     "zone_days": 1891,
+     "equal": 1891,
+     "ok": true
+    },
+    "forecast24_missing_hours_per_zone": 0
+   }
+  },
+  "seconds": 64.37,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 107.4
+  },
+  "finished_at": "2026-11-05T01:35:36+00:00"
+ },
+ "full": {
+  "status": "ok",
+  "stats": {
+   "zones": 61,
+   "counts_daily": 44591,
+   "weather_daily": 89182,
+   "predictions_daily": 66795,
+   "metrics": 24579,
+   "bench": 108,
+   "calendar": 731,
+   "checks": {
+    "counts_rows_ok": true,
+    "weather_rows_ok": true,
+    "days": 731,
+    "spot_check": {
+     "zone_id": 133,
+     "date": "2024-06-19",
+     "agg_rows": 96,
+     "array_sum": 1180,
+     "agg_sum": 1180,
+     "equal": true
+    },
+    "y_true_matches_counts": {
+     "zone_days": 22265,
+     "equal": 22265,
+     "ok": true
+    },
+    "forecast24_missing_hours_per_zone": 462
+   }
+  },
+  "seconds": 149.95,
+  "runtime": {
+   "python": "3.13.18",
+   "cpu_count": 2,
+   "ram_gb": 12.7,
+   "high_ram": false,
+   "disk_free_gb": 107.3
+  },
+  "finished_at": "2026-11-05T01:38:31+00:00"
+ }
+}

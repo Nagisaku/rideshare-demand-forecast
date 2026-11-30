@@ -1,0 +1,18 @@
+{
+ "checked_at": "2026-10-28T17:43:44+00:00",
+ "spark": {
+  "version": "4.0.4",
+  "master": "local[*]",
+  "default_parallelism": 2,
+  "driver_memory": "8g",
+  "shuffle_partitions": "16",
+  "session_timezone": "UTC"
+ },
+ "runtime": {
+  "python": "3.13.18",
+  "cpu_count": 2,
+  "ram_gb": 12.7,
+  "high_ram": false,
+  "disk_free_gb": 87.1
+ }
+}

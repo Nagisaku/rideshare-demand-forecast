@@ -1,0 +1,57 @@
+{
+ "model": "hgb2",
+ "horizon": 96,
+ "weather_source": "fc24p",
+ "config": "D",
+ "params": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 127,
+  "min_samples_leaf": 200,
+  "l2_regularization": 1.0
+ },
+ "fixed": {
+  "loss": "poisson",
+  "max_iter": 2000,
+  "early_stopping": true,
+  "validation_fraction": 0.1,
+  "n_iter_no_change": 20,
+  "categorical_features": "from_dtype",
+  "random_state": 0
+ },
+ "features": [
+  "zone_id",
+  "slot_of_day",
+  "dow",
+  "month",
+  "is_weekend",
+  "is_holiday",
+  "is_pre_holiday",
+  "special_day",
+  "lag_96",
+  "lag_192",
+  "mean_d1_7",
+  "sum_l96_191",
+  "mean_l96_100",
+  "lag_672",
+  "mean_w1_4",
+  "std_w1_4",
+  "weeks_available",
+  "precipitation_fc24",
+  "is_rain_fc24",
+  "precip_fc24_6h"
+ ],
+ "n_train": 2102304,
+ "n_test": 2137440,
+ "seconds_fit": 732.7,
+ "n_iter": 2000,
+ "sklearn": "1.6.1",
+ "runtime": {
+  "python": "3.13.18",
+  "cpu_count": 2,
+  "ram_gb": 12.7,
+  "high_ram": false,
+  "disk_free_gb": 86.9
+ },
+ "test_mae": 5.118080601556433,
+ "test_rmse": 8.636451813645108
+}

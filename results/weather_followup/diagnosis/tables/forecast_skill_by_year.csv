@@ -1,0 +1,3 @@
+year,temperature_2m_bias,temperature_2m_mae,temperature_2m_corr,precipitation_bias,precipitation_mae,precipitation_corr,wind_speed_10m_bias,wind_speed_10m_mae,wind_speed_10m_corr,rain_flag_agree_%,snow_flag_agree_%
+2024,-0.879,1.352,0.986,0.018,0.198,0.092,0.925,3.359,0.786,94.199,99.806
+2025,-0.779,1.336,0.989,0.028,0.157,0.085,0.845,3.323,0.834,94.629,99.489
