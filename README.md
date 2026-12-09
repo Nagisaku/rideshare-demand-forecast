@@ -40,7 +40,7 @@ documents/          Project proposal
 
 ## Pipeline
 
-Run the notebooks in the order below. Markdown notes, code comments, and some printed messages inside the notebooks are in Chinese; this table summarizes each step.
+Run the notebooks in the order below. Notes and code comments are in English followed by Chinese; some messages and table labels printed by the code, and so the saved outputs, are in Chinese. This table summarizes each step.
 
 | Notebook | Summary |
 | --- | --- |
